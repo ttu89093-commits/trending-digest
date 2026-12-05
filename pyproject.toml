@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trending-digest"
+version = "0.1.0"
+description = "把 GitHub Trending 榜单变成中文解读报告：许可证红线、活跃度与落地性评级一次到位"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "trending-digest contributors" }]
+keywords = ["github", "trending", "digest", "opensource", "license"]
+
+[project.scripts]
+trending-digest = "trending_digest.cli:main"
+
+[tool.setuptools]
+packages = ["trending_digest"]
